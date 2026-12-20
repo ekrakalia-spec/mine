@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Anniversary, My Love ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Georgia,serif;
+ background:linear-gradient(145deg,#21000c,#570018,#26000d);
+ color:#ffe8e8;
+ text-align:center;
+ min-height:100vh;
+ overflow-x:hidden;
+}
+main{max-width:650px;margin:auto;padding:35px 20px;position:relative;z-index:2}
+h1{color:#ffd4d4;font-size:34px}
+h2{color:#f5c5c5}
+p{font-size:18px;line-height:1.8}
+.card{
+ background:rgba(255,220,220,.09);
+ border:1px solid #a85b68;
+ border-radius:22px;
+ padding:25px 20px;
+ margin:22px 0;
+ box-shadow:0 8px 25px #10000666;
+}
+button{
+ background:linear-gradient(135deg,#a71942,#e5a0a9);
+ color:#fff;
+ border:0;
+ border-radius:30px;
+ padding:13px 25px;
+ margin:8px;
+ font-size:16px;
+ cursor:pointer;
+}
+button:active{transform:scale(.96)}
+.hidden{display:none}
+.small{font-size:14px;color:#e9b9c0}
+.petal{
+ position:fixed;
+ top:-30px;
+ width:15px;height:23px;
+ border-radius:100% 0 100% 0;
+ background:linear-gradient(135deg,#ff667c,#790019);
+ transform:rotate(25deg);
+ animation:fall linear forwards;
+ z-index:1;pointer-events:none;
+}
+@keyframes fall{
+ to{transform:translate(70px,110vh) rotate(650deg);opacity:0}
+}
+.heart{
+ position:fixed;
+ bottom:-30px;
+ color:#ff8298;
+ animation:float 7s linear forwards;
+ z-index:1;pointer-events:none;
+}
+@keyframes float{
+ to{transform:translateY(-110vh) rotate(25deg);opacity:0}
+}
+#message{white-space:pre-line}
+</style>
+</head>
+<body>
+<main>
+
+<section id="home">
+ <div class="card">
+  <p>🌹 A little surprise for you 🌹</p>
+  <h1>Happy Anniversary, My Love ❤️</h1>
+  <p>To my Dudu, my Lukku, my world…</p>
+  <p>
+   I made this little place just for you.
+   Every word, every surprise and every little detail
+   carries a piece of my heart.
+  </p>
+  <p>Distance may keep us apart, but my heart is always with you. ❤️</p>
+  <button onclick="show('quiz')">Open your surprise 💌</button>
+ </div>
+</section>
+
+<section id="quiz" class="hidden">
+ <div class="card">
+  <h1>Just a little love quiz 💗</h1>
+  <p id="question"></p>
+  <button onclick="yesAnswer()">YES ❤️</button>
+  <button onclick="noAnswer()">NO 🙈</button>
+  <p id="quizMessage"></p>
+ </div>
+</section>
+
+<section id="letters" class="hidden">
+ <h1>Open When… 💌</h1>
+ <p>For every moment when you wish I was beside you.</p>
+ <div class="card">
+  <button onclick="letter('miss')">Open when you miss me</button>
+  <button onclick="letter('sad')">Open when you feel sad</button>
+  <button onclick="letter('hug')">Open when you need a hug</button>
+  <button onclick="letter('sleep')">Open when you can't sleep</button>
+  <p id="letterText"></p>
+ </div>
+ <button onclick="show('love')">One more thing, Dudu ❤️</button>
+</section>
+
+<section id="love" class="hidden">
+ <div class="card">
+  <h1>To My World ❤️</h1>
+  <p>
+   Happy anniversary, my love.
+   I don't think words will ever be enough to explain
+   how much you mean to me.
+  </p>
+  <p>
+   You are my favourite person, my safe place,
+   my happiness and the one I want beside me
+   through every chapter of life.
+  </p>
+  <p>
+   Even when we're far away, I carry you in everything.
+   I miss your hugs, your smile, your presence
+   and all those little moments that belong only to us.
+  </p>
+  <p>
+   My Dudu, thank you for being my husband,
+   my best friend and my forever person.
+   I want a lifetime of anniversaries with you.
+  </p>
+  <p>
+   I wish I could hold you close today and whisper
+   how lucky I feel to call you mine.
+   Until I can, please remember that you are loved
+   more than you will ever know.
+  </p>
+  <h2>Forever yours, my Lukku. 💋</h2>
+  <button onclick="show('final')">Your final surprise 🎁</button>
+ </div>
+</section>
+
+<section id="final" class="hidden">
+ <div class="card">
+  <h1>One last question, My Love…</h1>
+  <p>Will you keep choosing me, loving me and making memories with me forever?</p>
+  <button onclick="celebrate()">I LOVE YOU TOO ❤️</button>
+ </div>
+</section>
+
+<section id="celebration" class="hidden">
+ <div class="card">
+  <h1>HAPPY ANNIVERSARY, DUDU! ❤️</h1>
+  <h2>Sending you a thousand hugs and kisses!</h2>
+  <p>Close your eyes, my love. Imagine me holding you as tightly as I can. 🤗</p>
+  <p style="font-size:55px">💋 ❤️ 🤗</p>
+  <button onclick="hug()">Send a big hug 🤗</button>
+  <button onclick="kiss()">Send a kiss 💋</button>
+  <p id="surpriseMessage"></p>
+  <h2>Forever and always, your Lukku. ❤️</h2>
+  <p>Happy Anniversary, My World. 🌹</p>
+ </div>
+</section>
+
+</main>
+
+<script>
+function show(id){
+ document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));
+ document.getElementById(id).classList.remove('hidden');
+ window.scrollTo(0,0);
+}
+
+const questions=[
+ "Dudu, do you love me? ❤️",
+ "Am I your favourite person, Lukku? 🥹",
+ "Will you hug me for a very long time when we meet? 🤗",
+ "Will you keep holding my hand through everything? 💗",
+ "Will you stay my forever person? 💍"
+];
+let current=0;
+
+function displayQuestion(){
+ document.getElementById('question').textContent=questions[current];
+ document.getElementById('quizMessage').textContent='';
+}
+function yesAnswer(){
+ current++;
+ if(current<questions.length){
+  displayQuestion();
+ }else{
+  show('letters');
+ }
+}
+function noAnswer(){
+ document.getElementById('quizMessage').textContent=
+ "Excuse me, Dudu! Try again! You know the answer is YES! 😂❤️";
+}
+displayQuestion();
+
+const letters={
+ miss:"My love, I miss you too. I wish I could cross every mile between us and come straight into your arms. Until then, remember that you're always in my heart. I love you, Dudu. ❤️",
+ sad:"My Lukku, please don't let a difficult day make you forget how special you are. I'm always cheering for you. I wish I could hold your hand and remind you that you never have to face everything alone. ❤️",
+ hug:"Imagine my arms wrapped tightly around you. No rushing, no letting go. Just you and me. I'm sending you the biggest hug until I can give you a real one. 🤗",
+ sleep:"Close your eyes, my world. Imagine me beside you, holding your hand and telling you how much I love you. Sleep peacefully, my Dudu. Sweet dreams. 💋"
+};
+function letter(type){
+ document.getElementById('letterText').textContent=letters[type];
+}
+
+function celebrate(){
+ show('celebration');
+ for(let i=0;i<25;i++)setTimeout(createPetal,i*100);
+}
+function hug(){
+ document.getElementById('surpriseMessage').textContent=
+ "A very tight hug from your wife! I wish I could hold you right now. 🤗❤️";
+}
+function kiss(){
+ document.getElementById('surpriseMessage').textContent=
+ "Muaaaah! A million kisses for my Dudu! 💋💋💋";
+}
+function createPetal(){
+ const p=document.createElement('div');
+ p.className='petal';
+ p.style.left=Math.random()*100+'vw';
+ p.style.animationDuration=(5+Math.random()*5)+'s';
+ document.body.appendChild(p);
+ setTimeout(()=>p.remove(),11000);
+}
+function createHeart(){
+ const h=document.createElement('div');
+ h.className='heart';
+ h.textContent='♥';
+ h.style.left=Math.random()*100+'vw';
+ h.style.fontSize=(14+Math.random()*20)+'px';
+ h.style.animationDuration=(5+Math.random()*5)+'s';
+ document.body.appendChild(h);
+ setTimeout(()=>h.remove(),11000);
+}
+setInterval(createPetal,450);
+setInterval(createHeart,1200);
+</script>
+</body>
+</html>
