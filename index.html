@@ -4,244 +4,726 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Anniversary, My Love ❤️</title>
+<title>Happy Anniversary My Love ❤️</title>
+
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;
- font-family:Georgia,serif;
- background:linear-gradient(145deg,#21000c,#570018,#26000d);
- color:#ffe8e8;
- text-align:center;
- min-height:100vh;
- overflow-x:hidden;
+* {
+  box-sizing: border-box;
 }
-main{max-width:650px;margin:auto;padding:35px 20px;position:relative;z-index:2}
-h1{color:#ffd4d4;font-size:34px}
-h2{color:#f5c5c5}
-p{font-size:18px;line-height:1.8}
-.card{
- background:rgba(255,220,220,.09);
- border:1px solid #a85b68;
- border-radius:22px;
- padding:25px 20px;
- margin:22px 0;
- box-shadow:0 8px 25px #10000666;
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: linear-gradient(145deg,#19000a,#4b0018,#26000d);
+  color: #ffe5e9;
+  text-align: center;
+  min-height: 100vh;
+  overflow-x: hidden;
 }
-button{
- background:linear-gradient(135deg,#a71942,#e5a0a9);
- color:#fff;
- border:0;
- border-radius:30px;
- padding:13px 25px;
- margin:8px;
- font-size:16px;
- cursor:pointer;
+
+main {
+  max-width: 680px;
+  margin: auto;
+  padding: 25px 17px 60px;
+  position: relative;
+  z-index: 2;
 }
-button:active{transform:scale(.96)}
-.hidden{display:none}
-.small{font-size:14px;color:#e9b9c0}
-.petal{
- position:fixed;
- top:-30px;
- width:15px;height:23px;
- border-radius:100% 0 100% 0;
- background:linear-gradient(135deg,#ff667c,#790019);
- transform:rotate(25deg);
- animation:fall linear forwards;
- z-index:1;pointer-events:none;
+
+h1 {
+  color: #ffd1d9;
+  font-size: 34px;
+  line-height: 1.3;
 }
-@keyframes fall{
- to{transform:translate(70px,110vh) rotate(650deg);opacity:0}
+
+h2 {
+  color: #ffc0cb;
 }
-.heart{
- position:fixed;
- bottom:-30px;
- color:#ff8298;
- animation:float 7s linear forwards;
- z-index:1;pointer-events:none;
+
+p {
+  font-size: 17px;
+  line-height: 1.9;
 }
-@keyframes float{
- to{transform:translateY(-110vh) rotate(25deg);opacity:0}
+
+.card {
+  background: rgba(255,220,230,.09);
+  border: 1px solid #a65a70;
+  border-radius: 23px;
+  padding: 25px 19px;
+  margin: 22px 0;
+  box-shadow: 0 8px 30px #0005;
 }
-#message{white-space:pre-line}
+
+button {
+  background: linear-gradient(135deg,#971536,#d66c88,#a52a4e);
+  color: white;
+  border: 1px solid #e9a6b6;
+  border-radius: 30px;
+  padding: 14px 24px;
+  margin: 9px 5px;
+  font-size: 16px;
+  font-family: Georgia,serif;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(.96);
+}
+
+.hidden {
+  display: none !important;
+}
+
+.small {
+  color: #e9b5c1;
+  font-size: 14px;
+}
+
+.letter {
+  white-space: pre-line;
+  text-align: left;
+  padding: 12px 5px;
+}
+
+.petal {
+  position: fixed;
+  top: -35px;
+  width: 16px;
+  height: 24px;
+  border-radius: 100% 0 100% 0;
+  background: linear-gradient(135deg,#ff8a9e,#a5002d,#62001b);
+  animation: rosefall linear forwards;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes rosefall {
+  to {
+    transform: translate(80px,110vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+.heart {
+  position: fixed;
+  bottom: -35px;
+  color: #ff8aa5;
+  animation: heartfloat linear forwards;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes heartfloat {
+  to {
+    transform: translateY(-110vh) rotate(30deg);
+    opacity: 0;
+  }
+}
+
+.kiss {
+  font-size: 65px;
+  animation: kiss 1.5s infinite alternate;
+}
+
+@keyframes kiss {
+  from {transform:scale(1)}
+  to {transform:scale(1.2)}
+}
+
+.footer {
+  color: #eab4c1;
+  font-size: 13px;
+  margin-top: 30px;
+}
 </style>
 </head>
+
 <body>
+
 <main>
 
+<!-- HOME -->
+
 <section id="home">
- <div class="card">
-  <p>🌹 A little surprise for you 🌹</p>
-  <h1>Happy Anniversary, My Love ❤️</h1>
-  <p>To my Dudu, my Lukku, my world…</p>
-  <p>
-   I made this little place just for you.
-   Every word, every surprise and every little detail
-   carries a piece of my heart.
-  </p>
-  <p>Distance may keep us apart, but my heart is always with you. ❤️</p>
-  <button onclick="show('quiz')">Open your surprise 💌</button>
- </div>
+  <div class="card">
+    <p>🌹 A little surprise made with love 🌹</p>
+
+    <h1>Happy Anniversary, My Love ❤️</h1>
+
+    <h2>For My Dudu, My Lukku 💗</h2>
+
+    <p>
+      Welcome to our little world, my love.
+      I made this special place just for you.
+      Every word, every surprise and every little
+      detail comes straight from my heart.
+    </p>
+
+    <p>
+      Even though distance keeps us apart,
+      you will always have the biggest place
+      in my heart. 🥹❤️
+    </p>
+
+    <p>Ready for your surprise, Dudu? 💋</p>
+
+    <button onclick="show('quiz')">
+      Open Your Surprise 💌
+    </button>
+  </div>
 </section>
+
+
+<!-- LOVE QUIZ -->
 
 <section id="quiz" class="hidden">
- <div class="card">
-  <h1>Just a little love quiz 💗</h1>
-  <p id="question"></p>
-  <button onclick="yesAnswer()">YES ❤️</button>
-  <button onclick="noAnswer()">NO 🙈</button>
-  <p id="quizMessage"></p>
- </div>
+  <div class="card">
+
+    <h1>A Little Love Quiz 💕</h1>
+
+    <p>
+      Let's see how much you love your Lukku! 😂❤️
+    </p>
+
+    <h2 id="question"></h2>
+
+    <button onclick="yesAnswer()">YES ❤️</button>
+
+    <button onclick="noAnswer()">NO 🙈</button>
+
+    <p id="quizMessage"></p>
+
+    <p class="small" id="quizProgress"></p>
+
+  </div>
 </section>
+
+
+<!-- OPEN WHEN LETTERS -->
 
 <section id="letters" class="hidden">
- <h1>Open When… 💌</h1>
- <p>For every moment when you wish I was beside you.</p>
- <div class="card">
-  <button onclick="letter('miss')">Open when you miss me</button>
-  <button onclick="letter('sad')">Open when you feel sad</button>
-  <button onclick="letter('hug')">Open when you need a hug</button>
-  <button onclick="letter('sleep')">Open when you can't sleep</button>
-  <p id="letterText"></p>
- </div>
- <button onclick="show('love')">One more thing, Dudu ❤️</button>
+
+  <h1>Open When... 💌</h1>
+
+  <p>
+    For every moment when you wish I was beside you.
+    ❤️
+  </p>
+
+  <div class="card">
+
+    <button onclick="letter('miss')">
+      When You Miss Me 🥺
+    </button>
+
+    <button onclick="letter('sad')">
+      When You Feel Sad 💗
+    </button>
+
+    <button onclick="letter('hug')">
+      When You Need A Hug 🤗
+    </button>
+
+    <button onclick="letter('sleep')">
+      When You Can't Sleep 🌙
+    </button>
+
+    <button onclick="letter('love')">
+      When You Need To Feel Loved ❤️
+    </button>
+
+    <div class="letter" id="letterText"></div>
+
+  </div>
+
+  <button onclick="show('love')">
+    Read My Heart, Dudu ❤️
+  </button>
+
 </section>
+
+
+<!-- LONG ANNIVERSARY LETTER -->
 
 <section id="love" class="hidden">
- <div class="card">
-  <h1>To My World ❤️</h1>
-  <p>
-   Happy anniversary, my love.
-   I don't think words will ever be enough to explain
-   how much you mean to me.
-  </p>
-  <p>
-   You are my favourite person, my safe place,
-   my happiness and the one I want beside me
-   through every chapter of life.
-  </p>
-  <p>
-   Even when we're far away, I carry you in everything.
-   I miss your hugs, your smile, your presence
-   and all those little moments that belong only to us.
-  </p>
-  <p>
-   My Dudu, thank you for being my husband,
-   my best friend and my forever person.
-   I want a lifetime of anniversaries with you.
-  </p>
-  <p>
-   I wish I could hold you close today and whisper
-   how lucky I feel to call you mine.
-   Until I can, please remember that you are loved
-   more than you will ever know.
-  </p>
-  <h2>Forever yours, my Lukku. 💋</h2>
-  <button onclick="show('final')">Your final surprise 🎁</button>
- </div>
+
+  <div class="card">
+
+    <p>🌹 A letter from your wife 🌹</p>
+
+    <h1>To My Dudu, My Love ❤️</h1>
+
+    <h2>My Lukku, My World, My Everything... 🥹</h2>
+
+    <p>
+      Happy Anniversary, my love! ❤️ I honestly don't
+      know where to begin because there is so much
+      I want to tell you. Sometimes even a thousand
+      words don't feel enough to explain what you
+      mean to me. Today is not just another day;
+      it is a reminder of us, of our love, of the
+      beautiful bond we share and of the journey
+      we are building together. I wish more than
+      anything that I could be next to you right
+      now, holding your hands, looking into your
+      eyes, hugging you tightly and telling you
+      how much I love you. I wish I could wake up
+      beside you, annoy you with my silly talks,
+      steal your hugs, make you smile and spend
+      this special day with you. But even though
+      distance separates us physically, you are
+      always with me in my thoughts, in my prayers,
+      in my little smiles and in every dream I have
+      about our future. ❤️
+    </p>
+
+    <p>
+      Dudu, do you know how much you mean to me?
+      I don't think I tell you enough, but you are
+      such a huge part of my life. You are the
+      person I want to share every little thing
+      with, even the most random and silly things.
+      When something funny happens, I want to tell
+      you first. When something makes me happy,
+      I want to share that happiness with you.
+      When I have a bad day, I want your voice
+      to make everything feel better. Sometimes
+      I don't even need you to say anything
+      special; just knowing that you're there
+      is enough. You have become my favourite
+      notification, my favourite voice, my
+      favourite person to annoy and the one person
+      whose attention I will probably never get
+      tired of asking for. 😂💕 I want all your
+      little moments, your random talks, your
+      silly jokes, your sleepy voice, your laughter
+      and even your annoying habits. I want all
+      of you, because you're my person, Lukku. 🫶🏻
+    </p>
+
+    <p>
+      My love, I know our journey isn't always easy.
+      Long distance means missing birthdays,
+      ordinary evenings, little celebrations
+      and those everyday moments that other couples
+      sometimes take for granted. It means wishing
+      you were here when I need a hug, looking at
+      my phone hoping to see your message and
+      counting the days until I can see you again.
+      There are nights when I wish I could just
+      teleport to you, hide in your arms and forget
+      about everything else. 🥺❤️ Sometimes a
+      phone call isn't enough, a message isn't
+      enough and all I really want is a real hug
+      from you. I miss the simple things: sitting
+      together, eating together, laughing over
+      silly things, going for walks and falling
+      asleep knowing you're right next to me.
+      I look forward to the day when we won't have
+      to count the days until we meet, when goodbye
+      won't be part of our routine and when I can
+      finally enjoy all those ordinary moments
+      with you. 🏡💕
+    </p>
+
+    <p>
+      I want you to know that I don't expect our
+      life to be perfect, Dudu. I know there will
+      be difficult days, misunderstandings,
+      disagreements and moments when things don't
+      go exactly as we planned. But I never want
+      us to forget that we are on the same team.
+      I want us to keep talking, keep understanding,
+      keep forgiving and keep choosing each other.
+      I want to be the person you can come to
+      without pretending to be strong all the time.
+      You can tell me about your worries, your
+      dreams, your fears and even the things you
+      don't know how to explain. I want to
+      celebrate your achievements as if they were
+      my own and support you when things feel
+      difficult. I want to remind you that you
+      are capable of so much and that I will
+      always be proud of you. Your happiness
+      matters to me, your peace matters to me
+      and your dreams matter to me. ❤️✨
+    </p>
+
+    <p>
+      My Lukku, I want a lifetime of little things
+      with you. I want random dates, late-night
+      food plans, long drives, holidays, silly
+      photographs, unexpected gifts, beautiful
+      sunsets, lazy mornings and endless
+      conversations. I want to argue about what
+      to eat and then probably end up eating
+      whatever you choose. 😂 I want to steal
+      your food, annoy you when you're busy,
+      ask for hugs when you're doing something
+      and demand kisses for absolutely no reason.
+      I want all those silly little memories that
+      might seem ordinary to everyone else but
+      will mean everything to me because they
+      are with you. I want to celebrate every
+      anniversary with you, not just with expensive
+      gifts or big surprises, but with the happiness
+      of knowing that we are still together and
+      still choosing each other. I want to make
+      our home a place where both of us feel safe,
+      understood and happy. I want our future
+      to be filled with love, laughter, kindness
+      and beautiful memories. 💍🌹
+    </p>
+
+    <p>
+      And Dudu, thank you. Thank you for being
+      part of my life. Thank you for being my
+      husband, for being part of my story and
+      for giving me someone to dream about a
+      future with. Thank you for all the little
+      things, the love, the memories, the smiles,
+      the care and the moments that have made
+      our journey special. I know I may not
+      always express my feelings perfectly.
+      Sometimes I might get emotional, sometimes
+      I might overthink and sometimes I might
+      just want extra attention from you. But
+      behind all those little things is a girl
+      who loves you deeply and wants to feel
+      close to her favourite person. I hope you
+      never doubt how important you are to me.
+      Even on an ordinary day, even when I cannot
+      express it properly, even when distance
+      makes everything feel difficult, my love
+      for you is still here. 🥹❤️
+    </p>
+
+    <p>
+      If I could give you one gift today, it would
+      be the ability to see yourself through my
+      eyes. You would see how special you are to
+      me, how much your smile means to me and
+      how much happiness your presence brings
+      into my life. You would understand why I
+      miss you so much, why I look forward to
+      our calls and why even the smallest moments
+      with you mean everything. I wish I could
+      save every hug, every kiss and every second
+      together in a little box so that I could
+      open it whenever I miss you. Until then,
+      I will keep collecting memories with you
+      and dreaming about all the beautiful ones
+      still waiting for us. ❤️📸
+    </p>
+
+    <p>
+      One day, my love, I hope we will read this
+      letter together while sitting beside each
+      other. I hope we will laugh about how
+      difficult long distance felt, how many
+      times we counted days and how many times
+      we wished we could be together. I hope
+      we will look at each other and realise
+      that all the waiting was worth it because
+      we finally have the everyday life we once
+      dreamed about. No more screens between us,
+      no more temporary goodbyes, just me and you,
+      building our little world together. Until
+      that day comes, please keep my love close
+      to your heart. I am sending you the tightest
+      hug, the sweetest kiss and all the love
+      I have. 🤗💋
+    </p>
+
+    <p>
+      And finally, my Dudu, if there is one thing
+      I want you to remember from this entire
+      website, it is this: I would choose you
+      again. In every version of life, in every
+      distance, in every difficult moment and
+      in every beautiful beginning, I would
+      still want you. I don't just want you for
+      today's anniversary; I want you for all
+      the ordinary days, the unexpected
+      adventures, the quiet nights, the big
+      celebrations and every little moment
+      in between. I want to keep falling in
+      love with you as we grow, change and build
+      our future together. You are not just
+      a part of my world, you are my favourite
+      part of it. ❤️♾️
+    </p>
+
+    <h2>Happy Anniversary, My Love! 🌹💍</h2>
+
+    <p>
+      May Allah keep our bond filled with love,
+      happiness, patience and blessings. May we
+      always find our way back to each other,
+      may our love become stronger with every
+      passing year and may all the dreams we
+      share slowly become our reality. I want
+      a lifetime with you, Dudu. I want countless
+      anniversaries, birthdays, random dates,
+      late-night conversations and a home filled
+      with love. I don't know what the future
+      has planned for us, but I know one thing:
+      I want you in it. Today, tomorrow, on every
+      anniversary and for all the years after
+      that. ❤️
+    </p>
+
+    <h2>
+      Forever yours, My Lukku. ❤️💋
+    </h2>
+
+    <p>
+      Your wife, your biggest supporter,
+      your biggest fan and the girl who will
+      always be waiting for your hugs and kisses.
+      🫶🏻
+    </p>
+
+    <button onclick="show('final')">
+      Your Final Surprise, Dudu 🎁
+    </button>
+
+  </div>
 </section>
+
+
+<!-- FINAL SURPRISE -->
 
 <section id="final" class="hidden">
- <div class="card">
-  <h1>One last question, My Love…</h1>
-  <p>Will you keep choosing me, loving me and making memories with me forever?</p>
-  <button onclick="celebrate()">I LOVE YOU TOO ❤️</button>
- </div>
+
+  <div class="card">
+
+    <h1>One Last Question, My Love ❤️</h1>
+
+    <p>
+      Will you keep choosing me, loving me
+      and making beautiful memories with me
+      forever? 🥹
+    </p>
+
+    <button onclick="celebrate()">
+      I LOVE YOU TOO ❤️
+    </button>
+
+  </div>
+
 </section>
 
+
+<!-- HUG AND KISS CELEBRATION -->
+
 <section id="celebration" class="hidden">
- <div class="card">
-  <h1>HAPPY ANNIVERSARY, DUDU! ❤️</h1>
-  <h2>Sending you a thousand hugs and kisses!</h2>
-  <p>Close your eyes, my love. Imagine me holding you as tightly as I can. 🤗</p>
-  <p style="font-size:55px">💋 ❤️ 🤗</p>
-  <button onclick="hug()">Send a big hug 🤗</button>
-  <button onclick="kiss()">Send a kiss 💋</button>
-  <p id="surpriseMessage"></p>
-  <h2>Forever and always, your Lukku. ❤️</h2>
-  <p>Happy Anniversary, My World. 🌹</p>
- </div>
+
+  <div class="card">
+
+    <p>🌹 Our little love celebration 🌹</p>
+
+    <h1>HAPPY ANNIVERSARY, DUDU! ❤️</h1>
+
+    <h2>My Love, My World, My Lukku 🥹</h2>
+
+    <div class="kiss">💋❤️🤗</div>
+
+    <p>
+      Imagine me standing in front of you,
+      running into your arms and giving you
+      the biggest hug ever.
+    </p>
+
+    <p>
+      I wish I could kiss you a thousand times
+      and tell you how much I love you.
+      Until then, accept these virtual hugs
+      and kisses from your wife. 💋
+    </p>
+
+    <button onclick="hug()">
+      Send Me A Big Hug 🤗
+    </button>
+
+    <button onclick="kiss()">
+      Send Me A Kiss 💋
+    </button>
+
+    <p id="surpriseMessage"></p>
+
+    <h2>Forever and Always, My Love. ❤️</h2>
+
+    <p>
+      No matter how far apart we are,
+      you will always have my heart.
+      Happy Anniversary, My World. 🌹
+    </p>
+
+    <p class="footer">
+      Made with endless love, just for you. ❤️
+    </p>
+
+  </div>
+
 </section>
 
 </main>
 
+
 <script>
-function show(id){
- document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));
- document.getElementById(id).classList.remove('hidden');
- window.scrollTo(0,0);
+
+// NAVIGATION
+
+function show(id) {
+  document.querySelectorAll('main section').forEach(section => {
+    section.classList.add('hidden');
+  });
+
+  document.getElementById(id).classList.remove('hidden');
+
+  window.scrollTo(0,0);
 }
 
-const questions=[
- "Dudu, do you love me? ❤️",
- "Am I your favourite person, Lukku? 🥹",
- "Will you hug me for a very long time when we meet? 🤗",
- "Will you keep holding my hand through everything? 💗",
- "Will you stay my forever person? 💍"
+
+// LOVE QUIZ
+
+const questions = [
+  "Dudu, do you love me? ❤️",
+  "Am I your favourite person, Lukku? 🥹",
+  "Do you miss my hugs and kisses? 💋",
+  "Will you hug me for a very long time when we meet? 🤗",
+  "Will you keep holding my hand through everything? 💗",
+  "Will you stay my forever person? 💍"
 ];
-let current=0;
 
-function displayQuestion(){
- document.getElementById('question').textContent=questions[current];
- document.getElementById('quizMessage').textContent='';
+let currentQuestion = 0;
+
+function displayQuestion() {
+  document.getElementById('question').textContent =
+    questions[currentQuestion];
+
+  document.getElementById('quizMessage').textContent =
+    '';
+
+  document.getElementById('quizProgress').textContent =
+    'Question ' + (currentQuestion + 1) +
+    ' of ' + questions.length;
 }
-function yesAnswer(){
- current++;
- if(current<questions.length){
-  displayQuestion();
- }else{
-  show('letters');
- }
+
+function yesAnswer() {
+  currentQuestion++;
+
+  if(currentQuestion < questions.length) {
+    displayQuestion();
+  } else {
+    show('letters');
+  }
 }
-function noAnswer(){
- document.getElementById('quizMessage').textContent=
- "Excuse me, Dudu! Try again! You know the answer is YES! 😂❤️";
+
+function noAnswer() {
+  document.getElementById('quizMessage').textContent =
+    "Excuse me, Dudu! 😂 Try again! You know the answer is YES! I am your Lukku! ❤️";
 }
+
 displayQuestion();
 
-const letters={
- miss:"My love, I miss you too. I wish I could cross every mile between us and come straight into your arms. Until then, remember that you're always in my heart. I love you, Dudu. ❤️",
- sad:"My Lukku, please don't let a difficult day make you forget how special you are. I'm always cheering for you. I wish I could hold your hand and remind you that you never have to face everything alone. ❤️",
- hug:"Imagine my arms wrapped tightly around you. No rushing, no letting go. Just you and me. I'm sending you the biggest hug until I can give you a real one. 🤗",
- sleep:"Close your eyes, my world. Imagine me beside you, holding your hand and telling you how much I love you. Sleep peacefully, my Dudu. Sweet dreams. 💋"
+
+// OPEN WHEN LETTERS
+
+const letters = {
+
+  miss:
+  "My Dudu, I miss you too. 🥺❤️ I wish I could cross every mile between us and come straight into your arms. I miss your presence, your smile, your voice and all our little moments. Until we meet again, remember that you're always in my heart. Sending you a million kisses. 💋",
+
+  sad:
+  "My Lukku, please don't let a difficult day make you forget how special you are. ❤️ I wish I could hold your hand, hug you tightly and remind you that you never have to face everything alone. I am always cheering for you, my love. You mean the world to me. 🫶🏻",
+
+  hug:
+  "Imagine my arms wrapped tightly around you. 🤗 No rushing, no letting go. Just you and me. I am sending you the biggest, warmest and tightest hug until I can give you a real one. I wish I could be there right now, Dudu. ❤️💋",
+
+  sleep:
+  "Close your eyes, my world. 🌙 Imagine me beside you, holding your hand and telling you how much I love you. I hope you sleep peacefully and dream of us. Sweet dreams, my Dudu. Sending you a goodnight kiss. 💋❤️",
+
+  love:
+  "My love, you are special to me in more ways than you can imagine. Never question your place in my heart. You are my husband, my favourite person and my forever. I love you endlessly, Lukku. ❤️♾️"
 };
-function letter(type){
- document.getElementById('letterText').textContent=letters[type];
+
+function letter(type) {
+  document.getElementById('letterText').textContent =
+    letters[type];
 }
 
-function celebrate(){
- show('celebration');
- for(let i=0;i<25;i++)setTimeout(createPetal,i*100);
+
+// FINAL SURPRISE
+
+function celebrate() {
+  show('celebration');
+
+  for(let i=0; i<35; i++) {
+    setTimeout(createPetal, i * 100);
+  }
 }
-function hug(){
- document.getElementById('surpriseMessage').textContent=
- "A very tight hug from your wife! I wish I could hold you right now. 🤗❤️";
+
+function hug() {
+  document.getElementById('surpriseMessage').textContent =
+    "A very tight hug from your wife! 🤗❤️ I wish I could hold you right now and never let go. Muaah!";
 }
-function kiss(){
- document.getElementById('surpriseMessage').textContent=
- "Muaaaah! A million kisses for my Dudu! 💋💋💋";
+
+function kiss() {
+  document.getElementById('surpriseMessage').textContent =
+    "Muaaaaaah! 💋💋💋 A million kisses for my Dudu! I love you so much, my Lukku! ❤️";
 }
-function createPetal(){
- const p=document.createElement('div');
- p.className='petal';
- p.style.left=Math.random()*100+'vw';
- p.style.animationDuration=(5+Math.random()*5)+'s';
- document.body.appendChild(p);
- setTimeout(()=>p.remove(),11000);
+
+
+// FALLING ROSE PETALS
+
+function createPetal() {
+  const petal = document.createElement('div');
+
+  petal.className = 'petal';
+
+  petal.style.left = Math.random() * 100 + 'vw';
+
+  petal.style.animationDuration =
+    (5 + Math.random() * 5) + 's';
+
+  petal.style.opacity = 0.5 + Math.random() * 0.5;
+
+  document.body.appendChild(petal);
+
+  setTimeout(() => petal.remove(),11000);
 }
-function createHeart(){
- const h=document.createElement('div');
- h.className='heart';
- h.textContent='♥';
- h.style.left=Math.random()*100+'vw';
- h.style.fontSize=(14+Math.random()*20)+'px';
- h.style.animationDuration=(5+Math.random()*5)+'s';
- document.body.appendChild(h);
- setTimeout(()=>h.remove(),11000);
+
+
+// FLOATING HEARTS
+
+function createHeart() {
+  const heart = document.createElement('div');
+
+  heart.className = 'heart';
+
+  heart.textContent = '♥';
+
+  heart.style.left = Math.random() * 100 + 'vw';
+
+  heart.style.fontSize =
+    (14 + Math.random() * 20) + 'px';
+
+  heart.style.animationDuration =
+    (5 + Math.random() * 5) + 's';
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(),11000);
 }
+
+
+// BACKGROUND ANIMATIONS
+
 setInterval(createPetal,450);
 setInterval(createHeart,1200);
+
 </script>
+
 </body>
 </html>
